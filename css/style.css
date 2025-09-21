@@ -1,0 +1,89 @@
+
+:root{
+    --color-azulOscuro:rgb(12, 117, 135);
+    --color-gris:  rgba(99, 97, 97, 0.765);
+    --color-black: black;
+    --color-whitesmoke: whitesmoke;
+}
+
+body{
+    background-color: var(--color-azulOscuro);
+    padding: 1.3rem;
+}
+
+#contenedor{
+    background-color: var(--color-whitesmoke);
+    min-width: 60rem;
+    min-height: 35rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 13px;
+}
+
+#contenedor h1{
+    background-color: var(--color-gris);
+    border: solid 1px var(--color-black);
+    color: var(--color-whitesmoke);
+    display: inline;
+    padding: 0.5rem;
+    border-left: solid 3px black;
+    border-top: solid 3px black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#salida{
+    min-width: 15rem;
+    padding: 0.4rem;
+    border: solid 2px var(--color-azulOscuro);
+    border-radius: 10px;
+    display: grid;
+    grid-template-areas: 
+    " iten1 . iten2"
+    "iten3 iten3 iten3";
+    gap: 5px;
+}
+#contenedorSelect{
+    width: 90%;
+}
+
+#elemenSelect{
+    margin: 0.3rem;
+    border: solid 1.6px var(--color-azulOscuro);
+    background-color: var(--color-whitesmoke);
+    color: var(--color-azulOscuro);
+}
+
+#elemenSelect:hover{
+    background-color: var(--color-azulOscuro);
+    color: var(--color-whitesmoke);
+}
+
+#elemenSelect:active{
+    transform: scale(0.92);
+}
+
+#imagen{
+    grid-area: iten1;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: none;
+}
+
+#temp{
+    grid-area: iten2;
+    font-size: 1.6em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    height: 6rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#textTemperatura{
+    grid-area: iten3;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+

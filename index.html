@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Colombia temperatura</title>
+</head>
+<body>
+<div id="contenedor">    
+    <h1>COLOMBIA HOY!!!!</h1>
+    <div id="salida">
+        <img src="img/calor.jpg" id="imagen">
+        <div id="temp">0 °C</div>
+        <p id="textTemperatura">Descube la temperatura de tu region</p>
+    </div>
+    <div id="contenedorSelect">
+    <select id="elemenSelect" onchange="elegirPais()">
+        <option value="...">...</option>
+        <option value="Boyaca">Boyaca</option>
+        <option value="Antioquia">Antioquia</option>
+        <option value="Nariño">Nariño</option>
+        <option value="La guajira">La guajira</option>
+        <option value="Cordoba">Cordoba</option>
+        <option value="Amazonas">Amazonas</option>
+        <option value="Santander">Santander</option>
+        <option value="Risaralda">Risaralda</option>
+        <option value="Cundinamarca">Cundinamarca</option>
+    </select>
+    </div>
+    <script src="js/script.js"></script>
+</div>
+</body>
+</html>
